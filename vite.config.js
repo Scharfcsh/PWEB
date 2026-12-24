@@ -17,6 +17,10 @@ export default defineConfig({
   define: {
     __SITE_URL__: JSON.stringify(siteUrl),
   },
+  build: {
+    // three.js lives in its own lazily loaded chunk (the home page's 3D scene).
+    chunkSizeWarningLimit: 900,
+  },
   server: {
     host: true, // This allows access from other devices
     port: 5173, // Or any port you prefer

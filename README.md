@@ -7,6 +7,14 @@ Currently, two official plugins are available:
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
+## Home page
+
+The home page (`src/Portfolio.jsx`) is composed from sections in `src/Components/home/`, all driven by `src/constants/data.js` — edit that file to change copy, projects or links.
+
+- **3D background** — `src/Components/scene/ParticleScene.jsx` is a react-three-fiber point cloud (custom GLSL shader) that morphs between four shapes as you scroll: sphere → torus knot → lattice → galaxy. A section picks its shape with `data-stage="0..3"`. The scene is lazy-loaded after first paint, skipped without WebGL, and frozen when the visitor prefers reduced motion.
+- **Command menu** — `⌘K` / `Ctrl K` (or the search button in the nav, which is also the mobile menu) opens `src/Components/site/CommandPalette.jsx`: sections, projects, posts and contact links.
+- **Smooth scroll** — Lenis, home page only (`src/hooks/useSmoothScroll.js`).
+
 ## Blog
 
 Posts live in `src/content/blog/` as markdown files — the file name is the URL slug (`/blog/<slug>`). Each post starts with frontmatter:

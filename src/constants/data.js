@@ -6,7 +6,9 @@ export const personal = {
   email: "amanadhikari2003@gmail.com",
   github: "https://github.com/Scharfcsh",
   linkedin: "https://linkedin.com/in/amanadhikari",
-  resume: "/resume.pdf",
+  resume: "https://docs.google.com/document/d/199wvB8dij2EaHlwf1LJXTiIXcZJNuX9D2cSxkh6BIPg/edit?usp=sharing",
+  twitter: "https://x.com/amanadhikari49",
+  timeZone: "Asia/Kolkata",
 };
 
 export const about = [
@@ -41,7 +43,7 @@ export const stats = [
 // AMS Labs - Founder & Solo Developer
 export const amsLabs = {
   name: "AMS Labs",
-  tagline: "Software Products % Engineering",
+  tagline: "Software Products & Engineering",
   description: "Development studio where I build and ship production-grade software for real clients. From enterprise HRMS systems to corporate websites — I handle everything from architecture to deployment.",
   link: "https://www.amslabs.in",
   highlights: [
@@ -54,6 +56,14 @@ export const amsLabs = {
 // Professional Work - Production systems with real clients
 export const professionalWork = [
   {
+    name: "TopJobOffer",
+    description: "Full-stack job application platform with semantic job matching (pgvector + Gemini embeddings) and an automated ATS auto-apply pipeline.",
+    tech: ["FastAPI", "Next.js", "PostgreSQL", "Redis", "Playwright"],
+    github: null,
+    link: "https://topjoboffer.com",
+    highlight: true,
+  },
+  {
     name: "Nexus HRMS",
     description: "Full-stack HR management system with attendance tracking, payroll processing, and audit trails. 1 active client in production.",
     tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Tailwind CSS"],
@@ -63,7 +73,7 @@ export const professionalWork = [
   },
   {
     name: "Amslabs Website",
-    description: "Corporate website for Amslabs - Software products and engineering studio.`",
+    description: "Corporate website for AMS Labs — the software products and engineering studio.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
     github: null,
     link: "https://www.amslabs.in/",
