@@ -95,4 +95,34 @@ export const Icons = {
       <path d="M8 6H20M8 12H20M8 18H20M4 6H4.01M4 12H4.01M4 18H4.01" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   ),
+  search: (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+      <path d="M21 21L16.65 16.65M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  arrowDown: (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+      <path d="M12 5V19M12 19L6 13M12 19L18 13" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  arrowUpRight: (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+      <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  x: (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.75 3H20.8L14.13 10.62L22 21H15.86L11.05 14.71L5.54 21H2.48L9.62 12.85L2.08 3H8.38L12.72 8.74L17.75 3ZM16.68 19.17H18.37L7.46 4.73H5.65L16.68 19.17Z" />
+    </svg>
+  ),
+  document: (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+      <path d="M14 3H7C5.89543 3 5 3.89543 5 5V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V8M14 3L19 8M14 3V8H19M9 13H15M9 17H13" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  hash: (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+      <path d="M5 9H19M5 15H19M10 3L8 21M16 3L14 21" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
 };

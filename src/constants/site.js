@@ -23,3 +23,12 @@ export const authors = {
 };
 
 export const DEFAULT_AUTHOR = "aman-adhikari";
+
+// In-page sections of the home page, used by the nav and the command menu.
+export const homeSections = [
+  { id: "about", label: "About" },
+  { id: "work", label: "Work" },
+  { id: "lab", label: "Lab" },
+  { id: "writing", label: "Writing" },
+  { id: "contact", label: "Contact" },
+];

@@ -38,6 +38,11 @@ export default [
     },
   },
   {
+    // react-three-fiber elements take three.js props, not DOM attributes.
+    files: ['src/Components/scene/**/*.jsx'],
+    rules: { 'react/no-unknown-property': 'off' },
+  },
+  {
     files: ['scripts/**/*.mjs', 'vite.config.js'],
     languageOptions: { globals: globals.node },
   },
